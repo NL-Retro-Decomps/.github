@@ -11,8 +11,7 @@ adopted = false
 
 [repos.a2racer2]
 kind = "game"
-adopted = false
-old_name = "a2racer2-re"
+adopted = true
 
 [repos.redcat-rrr]
 kind = "game"
