@@ -1,0 +1,56 @@
+# What scripts/check_standard.py checks. STANDARD.md explains the rules.
+
+org = "NL-Retro-Decomps"
+
+# adopted = false: problems are listed, but don't fail the check.
+# old_name: tried when the repository has not been renamed yet. Remove it after the rename.
+
+[repos.grachtenracer]
+kind = "game"
+adopted = false
+
+[repos.a2racer2]
+kind = "game"
+adopted = false
+old_name = "a2racer2-re"
+
+[repos.redcat-rrr]
+kind = "game"
+adopted = false
+old_name = "redcat-rrr-re"
+
+[repos.decomp-mcp]
+kind = "tool"
+adopted = false
+
+[kinds.game]
+license = "MIT"
+description_start = "Matching decompilation of "
+homepage = true
+status_block = true
+claude_pointer = true
+delete_branch_on_merge = true
+files = [
+    "README.md", "CONTRIBUTING.md", "AGENTS.md", "CLAUDE.md", "LICENSE",
+    ".github/CODEOWNERS",
+    "docs/MATCHING.md", "docs/COMPILER.md", "docs/PLAN.md",
+    "tools/setup.sh", "tools/check.sh",
+    "port/README.md", "port/play.sh",
+]
+folders = ["src", "port", "tools", "data", "docs"]
+root_markdown = ["README.md", "CONTRIBUTING.md", "AGENTS.md", "CLAUDE.md"]
+readme_sections = [
+    "Play", "Matching decompilation", "Setup", "Layout",
+    "Contributing", "Credits", "License",
+]
+codeowners = ["/.github/", "/tools/", "/data/"]
+forbidden_extensions = [".exe", ".dll", ".iso", ".bin", ".cue", ".img"]
+topics = ["davilex", "decompilation", "game-port", "retro-gaming", "reverse-engineering"]
+labels = ["bug", "documentation", "good first issue", "help wanted", "matching", "port", "research"]
+branch_rules = ["pull_request", "deletion", "non_fast_forward"]
+
+[kinds.tool]
+license = "MIT"
+files = ["README.md", "LICENSE"]
+readme_sections = ["Setup", "Usage", "License"]
+topics = ["decompilation"]

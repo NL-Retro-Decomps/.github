@@ -1,0 +1,26 @@
+name: Something is wrong
+description: A port, website or tool doesn't work, or a port differs from the original game.
+labels: [bug]
+body:
+  - type: markdown
+    attributes:
+      value: Please don't attach game files or link to downloads of them. Screenshots are fine.
+  - type: textarea
+    id: what
+    attributes:
+      label: What happens?
+      description: What did you do, what did you see, and what did you expect? For a port, say how the original does it if you know.
+    validations:
+      required: true
+  - type: input
+    id: where
+    attributes:
+      label: Where?
+      description: Your browser and system, or your Linux distribution and the commit you built.
+      placeholder: Firefox on Windows 11
+    validations:
+      required: true
+  - type: textarea
+    id: extra
+    attributes:
+      label: Screenshots or error messages

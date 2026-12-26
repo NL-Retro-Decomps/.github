@@ -1,0 +1,27 @@
+name: A finding or a better name
+description: Something you worked out about the original game, or a better name for a function, class or variable.
+labels: [documentation]
+body:
+  - type: textarea
+    id: finding
+    attributes:
+      label: What did you find?
+    validations:
+      required: true
+  - type: textarea
+    id: evidence
+    attributes:
+      label: What does it rest on?
+      description: Addresses, the program or file they are in, and what you saw when you ran it.
+    validations:
+      required: true
+  - type: dropdown
+    id: confidence
+    attributes:
+      label: How sure are you?
+      options:
+        - Confirmed in the code or by running it
+        - Likely
+        - A guess
+    validations:
+      required: true
