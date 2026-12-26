@@ -18,6 +18,11 @@ adopted = true
 kind = "game"
 adopted = true
 
+[repos.vakantieracer]
+kind = "game"
+adopted = true
+skip = ["game-port", "port/play.sh"]       # no port yet
+
 [repos.batterycheck]
 kind = "game"
 adopted = true

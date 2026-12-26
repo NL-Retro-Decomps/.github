@@ -6,7 +6,7 @@ A contributor who knows one of our game repositories should find their way in th
 
 | Kind | Repositories | What applies |
 |---|---|---|
-| Game | `grachtenracer`, `a2racer2`, `redcat-rrr`, `batterycheck` | Everything on this page |
+| Game | `grachtenracer`, `a2racer2`, `redcat-rrr`, `vakantieracer`, `batterycheck` | Everything on this page |
 | Tool | `decomp-mcp` | Only [Tool repositories](#tool-repositories) |
 | Exempt | `status`, `reccmp`, `.github` | Nothing. Upptime generates `status`, and `reccmp` follows its upstream |
 
