@@ -2,13 +2,14 @@
 
 Dutch PC games from the CD-ROM years, taken apart and rebuilt by fans.
 
-We rebuild the source code of these games until it compiles to the same machine code as the original, and we make them playable on Linux and in the browser. Start at [retrodecomps.nl](https://retrodecomps.nl).
+We rebuild the source code of these games until it compiles to the same machine code as the original, and we make them playable on Linux and in the browser where we can. Start at [retrodecomps.nl](https://retrodecomps.nl).
 
 | Game | Original | Play | Source |
 |---|---|---|---|
 | Grachten Racer | Davilex, 2000, Windows | [In the browser](https://grachtenracer.retrodecomps.nl/play) | [grachtenracer](https://github.com/NL-Retro-Decomps/grachtenracer) |
 | A2 Racer II | Davilex, 1998, Windows | [In the browser](https://a2racer2.beroports.nl) | [a2racer2](https://github.com/NL-Retro-Decomps/a2racer2) |
 | RedCat's Razende Rekenrace | Davilex, 1996, DOS | [In the browser](https://redcat-rrr.beroports.nl) | [redcat-rrr](https://github.com/NL-Retro-Decomps/redcat-rrr) |
+| Battery Check | Orange Games, 1998, Windows | No port yet | [batterycheck](https://github.com/NL-Retro-Decomps/batterycheck) |
 
 Each README shows how far that game is.
 
@@ -26,4 +27,4 @@ Pick a game and open its `CONTRIBUTING.md`, or read the [general guide](https://
 - [reccmp](https://github.com/NL-Retro-Decomps/reccmp) is our fork of the tool that compares a rebuilt exe with the original.
 - [status](https://github.com/NL-Retro-Decomps/status) records the uptime of our sites, shown on [status.retrodecomps.nl](https://status.retrodecomps.nl).
 
-These are fan projects, not affiliated with Davilex or its successors. The games remain the property of their rights holders.
+These are fan projects, not affiliated with Davilex, Orange Games or their successors. The games remain the property of their rights holders.

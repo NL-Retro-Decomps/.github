@@ -176,7 +176,10 @@ def main(names):
     def run(name):
         try:
             entry = repos[name]
-            return check_repo(config["org"], name, entry, config["kinds"][entry["kind"]])
+            rules = dict(config["kinds"][entry["kind"]])
+            for key in ("topics", "files", "folders"):
+                rules[key] = [x for x in rules.get(key, []) if x not in entry.get("skip", [])]
+            return check_repo(config["org"], name, entry, rules)
         except (ApiError, OSError, subprocess.TimeoutExpired, ValueError) as error:
             return error
 

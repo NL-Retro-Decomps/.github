@@ -6,7 +6,7 @@ A contributor who knows one of our game repositories should find their way in th
 
 | Kind | Repositories | What applies |
 |---|---|---|
-| Game | `grachtenracer`, `a2racer2`, `redcat-rrr` | Everything on this page |
+| Game | `grachtenracer`, `a2racer2`, `redcat-rrr`, `batterycheck` | Everything on this page |
 | Tool | `decomp-mcp` | Only [Tool repositories](#tool-repositories) |
 | Exempt | `status`, `reccmp`, `.github` | Nothing. Upptime generates `status`, and `reccmp` follows its upstream |
 
@@ -36,6 +36,7 @@ docs/
 - These are the only Markdown files in the root. Other documents go in `docs/`, and more of them are fine.
 - `CLAUDE.md` contains only `@AGENTS.md`, so all assistants read the same instructions.
 - Work queues, session notes and agent run logs don't belong in the repository. Open work goes in issues, and lasting knowledge in `docs/`.
+- A game without a port has only `port/README.md`, which says so. `skip` in `standard.toml` lists what a repository leaves out, and why.
 - The scripts take the same names everywhere, but each wraps whatever its game needs.
 - Everything is in English. Names from the game stay as they are.
 
@@ -83,8 +84,8 @@ MIT, for all game and tool repositories. Third-party parts such as fonts keep th
 - Repository admins may bypass the review, but only on a pull request.
 - Merged branches are deleted automatically. The wiki is off, issues are on.
 - `.github/CODEOWNERS` covers at least `.github/`, `tools/` and `data/`.
-- The description follows this form: `Matching decompilation of <Game> (Davilex, <year>, <platform>), with a port to Linux and the browser. Needs your own copy of the game.`
-- The website field links to the playable port or the project's site.
+- The description follows this form: `Matching decompilation of <Game> (<developer>, <year>, <platform>), with a port to Linux and the browser. Needs your own copy of the game.` Leave out the port when there is none.
+- The website field links to the playable port, the project's site or the progress page.
 - Topics and labels: at least those in `standard.toml`.
 
 Grachten Racer adds a merge queue, a pull request guard and automatic approval, because it gets many more pull requests.

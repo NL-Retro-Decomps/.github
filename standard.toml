@@ -3,6 +3,7 @@
 org = "NL-Retro-Decomps"
 
 # adopted = false: problems are listed, but don't fail the check.
+# skip: topics, files and folders of the kind that this repository does not need. Say why.
 # old_name: tried when the repository has not been renamed yet. Remove it after the rename.
 
 [repos.grachtenracer]
@@ -16,6 +17,14 @@ adopted = true
 [repos.redcat-rrr]
 kind = "game"
 adopted = true
+
+[repos.batterycheck]
+kind = "game"
+adopted = false
+skip = [
+    "davilex",                                  # made by Orange Games
+    "game-port", "port/play.sh",                # no port yet
+]
 
 [repos.decomp-mcp]
 kind = "tool"
