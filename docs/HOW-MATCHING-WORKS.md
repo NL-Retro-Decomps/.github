@@ -23,6 +23,7 @@ It leaves little room for argument. "This behaves the same" is hard to prove, bu
 | Grachten Racer | Visual C++ 6.0 SP4 | reccmp |
 | A2 Racer II | Visual C++ 5.0 | our own object file comparison |
 | RedCat's Razende Rekenrace | Watcom C/C++ 10.5 | our own object file comparison |
+| Vakantie Racer | Visual C++ 6.0 SP3 and Delphi 5 | reccmp, and our own comparison for Delphi |
 | Battery Check | Visual C++ 5.0 SP3 | our own object file comparison |
 
 In each repository, `tools/check.sh` runs the comparison, `docs/MATCHING.md` describes the workflow and `docs/COMPILER.md` lists what we know about the compiler. Repositories that have not moved to the [standard layout](../STANDARD.md) yet have these in other places; their README says where.

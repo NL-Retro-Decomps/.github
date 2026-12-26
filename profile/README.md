@@ -9,6 +9,7 @@ We rebuild the source code of these games until it compiles to the same machine 
 | Grachten Racer | Davilex, 2000, Windows | [In the browser](https://grachtenracer.retrodecomps.nl/play) | [grachtenracer](https://github.com/NL-Retro-Decomps/grachtenracer) |
 | A2 Racer II | Davilex, 1998, Windows | [In the browser](https://a2racer2.beroports.nl) | [a2racer2](https://github.com/NL-Retro-Decomps/a2racer2) |
 | RedCat's Razende Rekenrace | Davilex, 1996, DOS | [In the browser](https://redcat-rrr.beroports.nl) | [redcat-rrr](https://github.com/NL-Retro-Decomps/redcat-rrr) |
+| Vakantie Racer | Davilex, 2000, Windows | No port yet | [vakantieracer](https://github.com/NL-Retro-Decomps/vakantieracer) |
 | Battery Check | Orange Games, 1998, Windows | No port yet | [batterycheck](https://github.com/NL-Retro-Decomps/batterycheck) |
 
 Each README shows how far that game is.
