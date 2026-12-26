@@ -16,7 +16,7 @@ old_name = "a2racer2-re"
 
 [repos.redcat-rrr]
 kind = "game"
-adopted = false
+adopted = true
 
 [repos.decomp-mcp]
 kind = "tool"
