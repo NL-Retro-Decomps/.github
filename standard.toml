@@ -19,7 +19,7 @@ adopted = true
 
 [repos.decomp-mcp]
 kind = "tool"
-adopted = false
+adopted = true
 
 [kinds.game]
 license = "MIT"
