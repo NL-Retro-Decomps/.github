@@ -25,9 +25,29 @@ This guide covers what is the same in every repository. If a repository has its 
 
 A maintainer reviews it. If you're unsure about something, write that in the description. A question or a half-finished idea is fine.
 
-## Working with an AI assistant
+## Using AI
 
-AI assistants are welcome. Each game repository has an `AGENTS.md` with instructions for them. You stay responsible for the result: run the checks yourself, say in the pull request that an assistant helped, and be ready to answer questions about the change.
+We encourage it. An assistant can explain assembly, try variations and write code with you, also if you are new to this. Each game repository has an `AGENTS.md` with instructions for it.
+
+You are responsible for everything you submit, as if you had written it yourself. So before you open a pull request:
+
+- run the checks yourself and read the result;
+- read the whole change, and make sure you can explain it to a reviewer;
+- remove what doesn't belong: comments that repeat the code, unrelated rewrites, and long descriptions that say little.
+
+**Say that AI helped** in the pull request when it wrote or shaped a real part of the code or text. The same goes for issues and comments, and check those before you post them too. You don't have to mention autocomplete, spelling or translation.
+
+**Give an AI service only what it needs.** The disassembly of the function you are working on is fine. Don't upload whole executables, disc images, game assets or the original compiler to an online service.
+
+**Agents that work on their own** need a maintainer's permission first. That means any agent that opens pull requests or issues, or comments, without a person checking each one. Its account has to say that it is automated and who runs it, and that person answers for what it does.
+
+### What we call slop
+
+- Unchecked or invented work: matches, addresses or test results that nobody saw, or code you can't explain.
+- Bloat: far more text or code than the change needs, or a pull request too big to review.
+- Bulk: many similar pull requests, issues or comments at once, without asking first.
+
+A maintainer may close slop without a full review, and will tell you why. Fix it and you are welcome to try again. If it keeps happening, we limit how many pull requests you can have open, and after that we block the account. Faking results on purpose is a matter for the [code of conduct](https://github.com/NL-Retro-Decomps/.github/blob/main/CODE_OF_CONDUCT.md) straight away.
 
 ## License
 
