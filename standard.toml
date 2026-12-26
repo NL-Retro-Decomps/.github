@@ -20,7 +20,7 @@ adopted = true
 
 [repos.batterycheck]
 kind = "game"
-adopted = false
+adopted = true
 skip = [
     "davilex",                                  # made by Orange Games
     "game-port", "port/play.sh",                # no port yet
