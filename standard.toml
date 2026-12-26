@@ -7,7 +7,7 @@ org = "NL-Retro-Decomps"
 
 [repos.grachtenracer]
 kind = "game"
-adopted = false
+adopted = true
 
 [repos.a2racer2]
 kind = "game"
