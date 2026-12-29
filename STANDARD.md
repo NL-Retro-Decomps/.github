@@ -6,7 +6,7 @@ A contributor who knows one of our game repositories should find their way in th
 
 | Kind | Repositories | What applies |
 |---|---|---|
-| Game | `grachtenracer`, `a2racer2`, `redcat-rrr`, `vakantieracer`, `batterycheck` | Everything on this page |
+| Game | `grachtenracer`, `a2racer2`, `redcat-rrr`, `vakantieracer`, `batterycheck`, `knightrider` | Everything on this page |
 | Tool | `decomp-mcp` | Only [Tool repositories](#tool-repositories) |
 | Exempt | `status`, `reccmp`, `.github` | Nothing. Upptime generates `status`, and `reccmp` follows its upstream |
 
@@ -15,7 +15,7 @@ Name a game repository after the game, in lower case, without a suffix such as `
 ## Files and folders
 
 ```text
-README.md  CONTRIBUTING.md  AGENTS.md  CLAUDE.md  LICENSE
+README.md  CONTRIBUTING.md  AGENTS.md  CLAUDE.md  LICENSE  NOTICE.md
 src/                the matching decompilation
 port/               the port, with its own README.md
   play.sh           build and run the port
@@ -34,7 +34,7 @@ docs/
 ```
 
 - These are the only Markdown files in the root. Other documents go in `docs/`, and more of them are fine.
-- `CLAUDE.md` contains only `@AGENTS.md`, so all assistants read the same instructions.
+- `CLAUDE.md` starts with `@AGENTS.md`, so all assistants read the same instructions.
 - Work queues, session notes and agent run logs don't belong in the repository. Open work goes in issues, and lasting knowledge in `docs/`.
 - A game without a port has only `port/README.md`, which says so. `skip` in `standard.toml` lists what a repository leaves out, and why.
 - The scripts take the same names everywhere, but each wraps whatever its game needs.
@@ -70,7 +70,7 @@ Say in the License section that the license covers our code and notes, not the g
 
 ## License
 
-MIT, for all game and tool repositories. Third-party parts such as fonts keep their own license, with the text next to them. Before you change the license of a repository, check for copied code and ask every contributor whose code is in it.
+GPL-3.0-or-later with the attribution term in `NOTICE.md` for game repositories, and MIT for tool repositories. Third-party parts such as fonts keep their own license, with the text next to them. Before you change the license of a repository, check for copied code and ask every contributor whose code is in it.
 
 ## CI
 

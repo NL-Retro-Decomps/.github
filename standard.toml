@@ -23,6 +23,11 @@ kind = "game"
 adopted = true
 skip = ["game-port", "port/play.sh"]       # no port yet
 
+[repos.knightrider]
+kind = "game"
+adopted = false
+skip = ["game-port", "port", "port/README.md", "port/play.sh"]  # no port yet
+
 [repos.batterycheck]
 kind = "game"
 adopted = true
@@ -36,21 +41,21 @@ kind = "tool"
 adopted = true
 
 [kinds.game]
-license = "MIT"
+license = "GPL-3.0"
 description_start = "Matching decompilation of "
 homepage = true
 status_block = true
 claude_pointer = true
 delete_branch_on_merge = true
 files = [
-    "README.md", "CONTRIBUTING.md", "AGENTS.md", "CLAUDE.md", "LICENSE",
+    "README.md", "CONTRIBUTING.md", "AGENTS.md", "CLAUDE.md", "LICENSE", "NOTICE.md",
     ".github/CODEOWNERS",
     "docs/MATCHING.md", "docs/COMPILER.md", "docs/PLAN.md",
     "tools/setup.sh", "tools/check.sh",
     "port/README.md", "port/play.sh",
 ]
 folders = ["src", "port", "tools", "data", "docs"]
-root_markdown = ["README.md", "CONTRIBUTING.md", "AGENTS.md", "CLAUDE.md"]
+root_markdown = ["README.md", "CONTRIBUTING.md", "AGENTS.md", "CLAUDE.md", "NOTICE.md"]
 readme_sections = [
     "Play", "Matching decompilation", "Setup", "Layout",
     "Contributing", "Credits", "License",
