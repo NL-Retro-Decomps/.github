@@ -144,8 +144,9 @@ def check_repo(org, name, entry, rules):
                 r"<!-- status -->.+?<!-- /status -->", readme, re.S):
             problems.append("README.md: no status block")
     if rules.get("claude_pointer") and "CLAUDE.md" in present:
-        if text("CLAUDE.md").strip() != "@AGENTS.md":
-            problems.append("CLAUDE.md: should contain only @AGENTS.md")
+        first_line = text("CLAUDE.md").lstrip().splitlines()[0].strip() if text("CLAUDE.md").strip() else ""
+        if first_line != "@AGENTS.md":
+            problems.append("CLAUDE.md: should start with @AGENTS.md")
     if "codeowners" in rules and ".github/CODEOWNERS" in present:
         owned = {line.split()[0] for line in text(".github/CODEOWNERS").splitlines()
                  if len(line.split()) > 1 and not line.startswith("#")}
