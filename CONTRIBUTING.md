@@ -23,6 +23,8 @@ This guide covers what is the same in every repository. If a repository has its 
 3. Run `tools/check.sh` if you changed decompiled code, or build the port if you changed the port.
 4. Open the pull request against `main` and say what you changed and how you checked it.
 
+**Claiming is optional.** On a game's website you can claim a function to show that you are working on it. You don't have to: a pull request for a function that you didn't claim, or that somebody else claimed, counts just the same.
+
 A maintainer reviews it. If you're unsure about something, write that in the description. A question or a half-finished idea is fine.
 
 ## Using AI
