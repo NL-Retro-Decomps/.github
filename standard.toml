@@ -31,10 +31,7 @@ skip = ["game-port", "port", "port/README.md", "port/play.sh"]  # no port yet
 [repos.batterycheck]
 kind = "game"
 adopted = true
-skip = [
-    "davilex",                                  # made by Orange Games
-    "game-port", "port/play.sh",                # no port yet
-]
+skip = ["davilex"]  # made by Orange Games
 
 [repos.decomp-mcp]
 kind = "tool"
